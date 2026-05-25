@@ -1,0 +1,22 @@
+
+<table class="table table-hover">
+  <thead class="table-dark">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Quantity</th>
+      <th>Met Quota</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let sale of sales">
+      <td>{{ sale.id }}</td>
+      <td>{{ sale.name }}</td>
+      <td>{{ sale.price }}</td>
+      <td>{{ sale.quantity }}</td>
+      <td *ngIf="sale.quantity > 100">Yes</td>
+      <td *ngIf="sale.quantity <= 100">No</td>
+    </tr>
+  </tbody>
+</table>
